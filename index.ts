@@ -4,7 +4,8 @@
 
 function sumaRecursiva(arr: number[]): number {
   // Tu código aquí
-  if (arr.length === 0) {return 0;
+  if (arr.length === 0) {
+    return 0;
   }else {
     let suma = 0;
     suma = arr.at(arr.length-1) as number;
